@@ -16,8 +16,8 @@
         "laravel/tinker": "^3.0",
         "livewire/livewire": "^4.3",
         "mallardduck/blade-lucide-icons": "^1.26",
-        "webgoeroe/core": "^0.59",
-        "webgoeroe/seo-growth": "^0.14.2",
+        "webgoeroe/core": "^0.63",
+        "webgoeroe/seo-growth": "^0.15",
         "webgoeroe/reviews": "^0.3"
     },
     "require-dev": {
