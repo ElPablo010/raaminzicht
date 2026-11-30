@@ -36,6 +36,14 @@ class AppServiceProvider extends ServiceProvider
     protected function registerBlocks(): void
     {
         Core::blocks()
+            // Hero: de boventitel kan de hoofdkop (H1) voor Google zijn, zonder
+            // dat de pagina er anders uitziet (zie sections/hero.blade.php).
+            ->extend('hero', fn (array $fields): array => [
+                ...$fields,
+                \Filament\Forms\Components\Toggle::make('eyebrow_as_heading')
+                    ->label('Boventitel is de hoofdkop voor Google')
+                    ->helperText('De pagina ziet er hetzelfde uit. Google leest dan de boventitel (bv. "Zonwering op maat") als onderwerp van de pagina, en de grote titel als gewone tekst.'),
+            ])
             // Logo-strip met partnermerken.
             ->register('partners', 'Partners / logo\'s', PartnersFields::class)
             // Galerij die uit de realisaties put (of uit losse foto's): eigen

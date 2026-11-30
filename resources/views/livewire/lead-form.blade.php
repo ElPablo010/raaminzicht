@@ -50,14 +50,15 @@
                     <input id="lead-phone" type="tel" wire:model="phone" autocomplete="tel" class="{{ $field }} @error('phone') {{ $fieldError }} @enderror" placeholder="{{ $this->txt('ph_phone', '04xx xx xx xx') }}">
                     @error('phone') <p class="mt-1 text-xs text-red-600">{{ $message }}</p> @enderror
                 </div>
-                <div class="sm:col-span-2">
+                {{-- Bij een offerte staat de straat ernaast; zonder adres neemt e-mail de volle breedte. --}}
+                <div @class(['sm:col-span-2' => $mode !== 'offerte']) wire:key="email-field">
                     <label class="{{ $labelCls }}" for="lead-email">{{ $this->txt('label_email', 'E-mail') }} <span class="text-accent-600">*</span></label>
                     <input id="lead-email" type="email" wire:model="email" autocomplete="email" class="{{ $field }} @error('email') {{ $fieldError }} @enderror" placeholder="{{ $this->txt('ph_email', 'naam@voorbeeld.be') }}">
                     @error('email') <p class="mt-1 text-xs text-red-600">{{ $message }}</p> @enderror
                 </div>
 
                 @if ($mode === 'offerte')
-                    <div class="sm:col-span-2" wire:key="address-street">
+                    <div wire:key="address-street">
                         <label class="{{ $labelCls }}" for="lead-street">{{ $this->txt('label_street', 'Straat en huisnummer') }} <span class="font-normal text-primary-900/50">(optioneel)</span></label>
                         <input id="lead-street" type="text" wire:model="street" autocomplete="street-address" class="{{ $field }} @error('street') {{ $fieldError }} @enderror" placeholder="{{ $this->txt('ph_street', 'Straatnaam 12') }}">
                         @error('street') <p class="mt-1 text-xs text-red-600">{{ $message }}</p> @enderror

@@ -4,7 +4,7 @@
     $bg = \Webgoeroe\Core\Filament\Schemas\Sections\SectionBackground::classes($content['background'] ?? null);
     $dark = \Webgoeroe\Core\Filament\Schemas\Sections\SectionBackground::isDark($content['background'] ?? null);
     $items = array_values(array_filter($content['items'] ?? [], fn ($i) => ! empty($i['question'])));
-    $itemBorder = $dark ? 'border-white/10' : 'border-primary-100';
+    $itemBorder = $dark ? 'border-white/10' : 'border-current';
     $qTone = $dark ? 'text-white' : 'text-primary-950';
     $aTone = $dark ? 'text-white/70' : 'text-primary-900/65';
 @endphp
@@ -18,7 +18,7 @@
             :dark="$dark"
         />
 
-        <div class="mt-12 divide-y {{ $itemBorder }} border-y {{ $itemBorder }}" x-data="{ open: null }">
+        <div class="mt-12 divide-y-[0.5px] {{ $itemBorder }} border-y-[0.5px] {{ $itemBorder }}" x-data="{ open: null }">
             @foreach ($items as $i => $item)
                 <div>
                     <button

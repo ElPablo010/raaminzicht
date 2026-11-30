@@ -11,6 +11,11 @@
         'medium' => 'min-h-[60vh] py-28 lg:min-h-[66vh]',
         default => 'min-h-[78vh] py-28 sm:py-32 lg:min-h-[86vh]',
     };
+    // Boventitel als hoofdkop: de pagina ziet er hetzelfde uit, maar voor Google
+    // is de boventitel (met het zoekwoord) de H1 en de grote sfeerzin gewone tekst.
+    $eyebrowIsHeading = ! empty($content['eyebrow_as_heading']) && ! empty($content['eyebrow']);
+    $eyebrowTag = $eyebrowIsHeading ? 'h1' : 'p';
+    $headingTag = $eyebrowIsHeading ? 'p' : 'h1';
 @endphp
 
 <x-site.sections.wrapper :content="$content" class="relative isolate overflow-hidden bg-primary-950 text-white">
@@ -32,14 +37,14 @@
     <div class="mx-auto flex max-w-7xl flex-col justify-center px-6 {{ $minH }}">
         <div class="max-w-2xl">
             @if (! empty($content['eyebrow']))
-                <p class="mb-5 flex items-center gap-3 text-xs font-semibold uppercase tracking-[0.18em] text-accent-300">
+                <{{ $eyebrowTag }} class="mb-5 flex items-center gap-3 font-sans text-xs font-semibold uppercase tracking-[0.18em] text-accent-300">
                     <span class="h-px w-10 bg-accent-300"></span>
                     {{ $content['eyebrow'] }}
-                </p>
+                </{{ $eyebrowTag }}>
             @endif
 
             @if (! empty($content['heading']))
-                <h1 class="text-balance text-4xl font-semibold leading-[1.05] sm:text-5xl lg:text-6xl">{{ $content['heading'] }}</h1>
+                <{{ $headingTag }} class="font-display text-balance text-4xl font-semibold leading-[1.05] sm:text-5xl lg:text-6xl">{{ $content['heading'] }}</{{ $headingTag }}>
             @endif
 
             @if (! empty($content['subtitle']))

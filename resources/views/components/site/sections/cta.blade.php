@@ -4,6 +4,11 @@
     $bg = \Webgoeroe\Core\Filament\Schemas\Sections\SectionBackground::classes($content['background'] ?? 'primary');
     $dark = \Webgoeroe\Core\Filament\Schemas\Sections\SectionBackground::isDark($content['background'] ?? 'primary');
     $ctas = $content['ctas'] ?? [];
+    // "Donker" is dezelfde kleur als de footer. Dit blok staat er meestal vlak
+    // boven, dus krijgt het hier een lichter petrol om ervan los te komen.
+    if (($content['background'] ?? null) === 'dark') {
+        $bg = 'bg-primary-800 text-white';
+    }
 @endphp
 
 <x-site.sections.wrapper :content="$content" class="{{ $bg }}">
