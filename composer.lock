@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "ef876faeb840ab771af05b03687f775a",
+    "content-hash": "76dffb0c6f619e89f2fa0658a4c15590",
     "packages": [
         {
             "name": "anourvalar/eloquent-serialize",
@@ -9080,6 +9080,49 @@
                 "issues": "https://github.com/ElPablo010/core/issues"
             },
             "time": "2026-11-28T10:44:20+00:00"
+        },
+        {
+            "name": "webgoeroe/reviews",
+            "version": "v0.3.1",
+            "source": {
+                "type": "git",
+                "url": "git@github.com:ElPablo010/reviews.git",
+                "reference": "98537c268162c54071ce29e8f195f5690d80bdbe"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/ElPablo010/reviews/zipball/98537c268162c54071ce29e8f195f5690d80bdbe",
+                "reference": "98537c268162c54071ce29e8f195f5690d80bdbe",
+                "shasum": ""
+            },
+            "require": {
+                "filament/filament": "^5.0",
+                "laravel/framework": "^13.0",
+                "php": "^8.3",
+                "webgoeroe/core": ">=0.11.1 <1.0"
+            },
+            "type": "library",
+            "extra": {
+                "laravel": {
+                    "providers": [
+                        "Webgoeroe\\Reviews\\ReviewsServiceProvider"
+                    ]
+                }
+            },
+            "autoload": {
+                "psr-4": {
+                    "Webgoeroe\\Reviews\\": "src/"
+                }
+            },
+            "license": [
+                "proprietary"
+            ],
+            "description": "Reviews-module van De WebGoeroe: Google-reviews vragen aan contacten met persoonlijke link, klikregistratie, herinneringen en afmelden, voor Laravel + Filament-sites op webgoeroe/core.",
+            "support": {
+                "source": "https://github.com/ElPablo010/reviews/tree/v0.3.1",
+                "issues": "https://github.com/ElPablo010/reviews/issues"
+            },
+            "time": "2026-11-28T08:08:34+00:00"
         },
         {
             "name": "webgoeroe/seo-growth",

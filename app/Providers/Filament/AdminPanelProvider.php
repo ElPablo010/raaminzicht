@@ -19,6 +19,7 @@ use Illuminate\Session\Middleware\StartSession;
 use Illuminate\View\Middleware\ShareErrorsFromSession;
 use Webgoeroe\Core\CorePlugin;
 use Webgoeroe\Core\Filament\NavigationOrder;
+use Webgoeroe\Reviews\ReviewsPlugin;
 use Webgoeroe\SeoGrowth\SeoGrowthPlugin;
 
 class AdminPanelProvider extends PanelProvider
@@ -52,6 +53,8 @@ class AdminPanelProvider extends PanelProvider
                 CorePlugin::make(),
                 // Groei-module: Vindbaarheid (Search Console, Analytics, SEO-advies, acties) + Leads → Overzicht.
                 SeoGrowthPlugin::make(),
+                // Reviews-module: Google-reviews vragen aan contacten (Reviews → Verzoeken + Instellingen).
+                ReviewsPlugin::make(),
             ])
             ->middleware([
                 EncryptCookies::class,
