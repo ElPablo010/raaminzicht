@@ -154,3 +154,26 @@ it('puts online only the chosen pages that have projects from their own town', f
         ->assertDontSee('href="/ramen-en-deuren-olen"', false);
     $this->get('/sitemap.xml')->assertOk()->assertSee('/ramen-en-deuren-aarschot')->assertDontSee('/ramen-en-deuren-olen');
 });
+
+it('never publishes a page on that address that someone else made', function () {
+    seoPage('ramen-en-deuren', [['hero', ['eyebrow' => 'Ramen & deuren', 'heading' => 'Ramen en deuren op maat']]]);
+    \App\Models\Redirect::create(['from' => '/ramen-en-deuren-*', 'to' => '/ramen-en-deuren', 'status_code' => 301]);
+
+    $category = \App\Models\RealisatieCategory::create(['name' => 'Ramen en deuren', 'slug' => 'ramen-en-deuren']);
+    \App\Models\Realisatie::create([
+        'title' => 'Renovatie', 'slug' => 'renovatie-aarschot', 'location' => 'Aarschot', 'published' => true,
+        'photos' => [['src' => '/images/placeholders/realisatie-1.jpg', 'alt' => 'x']],
+    ])->categories()->attach($category);
+
+    // Concept van de SEO-bot op hetzelfde adres.
+    $bot = seoPage('ramen-en-deuren-aarschot', [['hero', ['heading' => 'Botconcept']], ['gallery', ['heading' => 'Werk']]]);
+    $bot->update(['published' => false]);
+
+    $this->seed(SeoStap1Seeder::class);
+
+    expect($bot->fresh()->published)->toBeFalse()
+        ->and($bot->fresh()->sections)->toHaveCount(2)
+        ->and(\App\Models\Redirect::where('from', '/ramen-en-deuren-aarschot')->exists())->toBeFalse();
+    $this->get('/ramen-en-deuren-aarschot')->assertRedirect('/ramen-en-deuren');
+    $this->get('/ramen-en-deuren')->assertOk()->assertDontSee('href="/ramen-en-deuren-aarschot"', false);
+});

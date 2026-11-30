@@ -131,6 +131,9 @@ class GemeentePaginasSeeder extends Seeder
         ],
     ];
 
+    /** Boventitel van het lokale tekstblok; daaraan herkent de seeder zijn eigen pagina's. */
+    public const KENMERK = 'Dicht bij huis';
+
     /** Welke gemeenten per product een pagina krijgen. */
     public const PAGINAS = [
         'ramen' => ['heist-op-den-berg', 'booischot', 'hulshout', 'begijnendijk', 'tremelo', 'aarschot', 'westerlo', 'herentals', 'olen'],
@@ -303,6 +306,19 @@ class GemeentePaginasSeeder extends Seeder
                     continue;
                 }
 
+                // Staat er op dit adres al een pagina die niet van deze seeder
+                // komt (bv. een concept van de SEO-bot), dan blijft die van de
+                // redacteur: niet publiceren. Op 30/11/2026 gingen zo twee
+                // ongekeurde botconcepten kort online.
+                $eigen = $page->sections->contains(fn ($s) => $s->section_type === 'text_media'
+                    && ($s->content['eyebrow'] ?? null) === self::KENMERK);
+
+                if (! $eigen) {
+                    $this->command?->warn("{$slug}: bestaande pagina van iemand anders, niet aangeraakt.");
+
+                    continue;
+                }
+
                 if ($gallery !== null && ($gallery->content['realisatie_selection'] ?? null) !== 'pick') {
                     $this->command?->warn("{$slug}: geen eigen projecten uit de gemeente, blijft concept.");
 
@@ -391,7 +407,7 @@ class GemeentePaginasSeeder extends Seeder
                 'section_id' => null,
             ]],
             ['text_media', [
-                'eyebrow' => 'Dicht bij huis',
+                'eyebrow' => self::KENMERK,
                 'heading' => $kop,
                 'intro' => '<p>'.$intro.'</p>'
                     .'<p>Dat merk je in de praktijk:</p>'
