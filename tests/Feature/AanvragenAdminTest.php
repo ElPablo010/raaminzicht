@@ -45,10 +45,11 @@ it('toont de eigen types en in het menu het aantal te beantwoorden aanvragen', f
 
     Livewire::test(ListFormSubmissions::class)
         ->assertOk()
-        ->set('activeTab', 'status_new')
+        ->set('activeTab', 'website')
+        ->filterTable('status', 'new')
         ->assertCanSeeTableRecords([$nieuw])
         ->assertCanNotSeeTableRecords([$beantwoord])
-        ->set('activeTab', 'all')
+        ->removeTableFilter('status')
         ->assertTableColumnFormattedStateSet('type', 'Toonzaalafspraak', $beantwoord);
 
     expect(FormSubmissionResource::getNavigationBadge())->toBe('1');

@@ -18,7 +18,7 @@ pest()->extend(TestCase::class)
     ->use(RefreshDatabase::class)
     // De standaardtests van de site-basis en de Groei-module draaien vanuit
     // de packages mee.
-    ->in('Feature', '../vendor/webgoeroe/core/tests/Feature', '../vendor/webgoeroe/seo-growth/tests/Feature', '../vendor/webgoeroe/reviews/tests/Feature');
+    ->in('../vendor/webgoeroe/core/tests/Feature');
 
 /*
 | Core-tests voor functies die deze site bewust anders doet: per test overgeslagen,
@@ -71,3 +71,12 @@ function something()
 {
     // ..
 }
+
+// Eigen tests van deze site gaan uit van de modules die de site gebruikt (core 0.67:
+// op een verse testdatabase staan ze uit).
+pest()->extend(TestCase::class)
+    ->use(RefreshDatabase::class)
+    ->beforeEach(function () {
+        config(['core.modules.visibility' => true, 'core.modules.reviews' => true]);
+    })
+    ->in('Feature');

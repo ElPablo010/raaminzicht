@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "9fbb80a3e52dc78b270445063f072528",
+    "content-hash": "a055ad1b82d89f5455ee41c6c93c9a0a",
     "packages": [
         {
             "name": "anourvalar/eloquent-serialize",
@@ -1156,16 +1156,16 @@
         },
         {
             "name": "filament/actions",
-            "version": "v5.12.3",
+            "version": "v5.12.4",
             "source": {
                 "type": "git",
                 "url": "https://github.com/filamentphp/actions.git",
-                "reference": "fe7e8dd1d6a6b18620da86e1fdf65f1a91a92af5"
+                "reference": "cd3271522310347096336cad912f3e5c38665958"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/filamentphp/actions/zipball/fe7e8dd1d6a6b18620da86e1fdf65f1a91a92af5",
-                "reference": "fe7e8dd1d6a6b18620da86e1fdf65f1a91a92af5",
+                "url": "https://api.github.com/repos/filamentphp/actions/zipball/cd3271522310347096336cad912f3e5c38665958",
+                "reference": "cd3271522310347096336cad912f3e5c38665958",
                 "shasum": ""
             },
             "require": {
@@ -1201,12 +1201,12 @@
                 "issues": "https://github.com/filamentphp/filament/issues",
                 "source": "https://github.com/filamentphp/filament"
             },
-            "time": "2026-11-28T21:57:39+00:00",
-            "published-time": "2026-11-30T15:48:58+00:00"
+            "time": "2026-12-01T22:03:58+00:00",
+            "published-time": "2026-12-01T22:04:06+00:00"
         },
         {
             "name": "filament/filament",
-            "version": "v5.12.3",
+            "version": "v5.12.4",
             "source": {
                 "type": "git",
                 "url": "https://github.com/filamentphp/panels.git",
@@ -1261,20 +1261,20 @@
                 "source": "https://github.com/filamentphp/filament"
             },
             "time": "2026-11-30T15:48:56+00:00",
-            "published-time": "2026-11-30T15:49:06+00:00"
+            "published-time": "2026-12-01T22:03:41+00:00"
         },
         {
             "name": "filament/forms",
-            "version": "v5.12.3",
+            "version": "v5.12.4",
             "source": {
                 "type": "git",
                 "url": "https://github.com/filamentphp/forms.git",
-                "reference": "97c7ed33b4570aa46d76586aed3f8f631945cb03"
+                "reference": "6f3aad0bdf44856baaea5928a3f350e979852872"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/filamentphp/forms/zipball/97c7ed33b4570aa46d76586aed3f8f631945cb03",
-                "reference": "97c7ed33b4570aa46d76586aed3f8f631945cb03",
+                "url": "https://api.github.com/repos/filamentphp/forms/zipball/6f3aad0bdf44856baaea5928a3f350e979852872",
+                "reference": "6f3aad0bdf44856baaea5928a3f350e979852872",
                 "shasum": ""
             },
             "require": {
@@ -1314,12 +1314,12 @@
                 "issues": "https://github.com/filamentphp/filament/issues",
                 "source": "https://github.com/filamentphp/filament"
             },
-            "time": "2026-11-30T16:02:18+00:00",
-            "published-time": "2026-11-30T16:04:39+00:00"
+            "time": "2026-12-01T22:03:43+00:00",
+            "published-time": "2026-12-01T22:03:53+00:00"
         },
         {
             "name": "filament/infolists",
-            "version": "v5.12.3",
+            "version": "v5.12.4",
             "source": {
                 "type": "git",
                 "url": "https://github.com/filamentphp/infolists.git",
@@ -1361,11 +1361,11 @@
                 "source": "https://github.com/filamentphp/filament"
             },
             "time": "2026-11-28T21:47:06+00:00",
-            "published-time": "2026-11-30T15:49:12+00:00"
+            "published-time": "2026-12-01T22:04:32+00:00"
         },
         {
             "name": "filament/notifications",
-            "version": "v5.12.3",
+            "version": "v5.12.4",
             "source": {
                 "type": "git",
                 "url": "https://github.com/filamentphp/notifications.git",
@@ -1409,11 +1409,11 @@
                 "source": "https://github.com/filamentphp/filament"
             },
             "time": "2026-11-28T21:47:47+00:00",
-            "published-time": "2026-11-30T16:00:10+00:00"
+            "published-time": "2026-12-01T22:04:15+00:00"
         },
         {
             "name": "filament/query-builder",
-            "version": "v5.12.3",
+            "version": "v5.12.4",
             "source": {
                 "type": "git",
                 "url": "https://github.com/filamentphp/query-builder.git",
@@ -1456,11 +1456,11 @@
                 "source": "https://github.com/filamentphp/filament"
             },
             "time": "2026-11-30T15:48:57+00:00",
-            "published-time": "2026-11-30T15:49:03+00:00"
+            "published-time": "2026-12-01T22:03:31+00:00"
         },
         {
             "name": "filament/schemas",
-            "version": "v5.12.3",
+            "version": "v5.12.4",
             "source": {
                 "type": "git",
                 "url": "https://github.com/filamentphp/schemas.git",
@@ -1502,11 +1502,11 @@
                 "source": "https://github.com/filamentphp/filament"
             },
             "time": "2026-11-30T15:59:42+00:00",
-            "published-time": "2026-11-30T15:59:49+00:00"
+            "published-time": "2026-12-01T22:03:45+00:00"
         },
         {
             "name": "filament/support",
-            "version": "v5.12.3",
+            "version": "v5.12.4",
             "source": {
                 "type": "git",
                 "url": "https://github.com/filamentphp/support.git",
@@ -1564,11 +1564,11 @@
                 "source": "https://github.com/filamentphp/filament"
             },
             "time": "2026-11-30T15:49:59+00:00",
-            "published-time": "2026-11-30T15:50:08+00:00"
+            "published-time": "2026-12-01T22:03:53+00:00"
         },
         {
             "name": "filament/tables",
-            "version": "v5.12.3",
+            "version": "v5.12.4",
             "source": {
                 "type": "git",
                 "url": "https://github.com/filamentphp/tables.git",
@@ -1611,11 +1611,11 @@
                 "source": "https://github.com/filamentphp/filament"
             },
             "time": "2026-11-30T15:49:15+00:00",
-            "published-time": "2026-11-30T15:49:25+00:00"
+            "published-time": "2026-12-01T22:04:00+00:00"
         },
         {
             "name": "filament/widgets",
-            "version": "v5.12.3",
+            "version": "v5.12.4",
             "source": {
                 "type": "git",
                 "url": "https://github.com/filamentphp/widgets.git",
@@ -1656,7 +1656,7 @@
                 "source": "https://github.com/filamentphp/filament"
             },
             "time": "2026-11-28T21:47:18+00:00",
-            "published-time": "2026-11-30T16:00:11+00:00"
+            "published-time": "2026-12-01T22:03:33+00:00"
         },
         {
             "name": "fruitcake/php-cors",
@@ -1795,16 +1795,16 @@
         },
         {
             "name": "guzzlehttp/guzzle",
-            "version": "8.6.0",
+            "version": "8.6.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/guzzle/guzzle.git",
-                "reference": "ba6574fd975ab16f87dc356729a36777c03851e8"
+                "reference": "d55f64afcb060d98a911f6c078e87059092f2aea"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/guzzle/guzzle/zipball/ba6574fd975ab16f87dc356729a36777c03851e8",
-                "reference": "ba6574fd975ab16f87dc356729a36777c03851e8",
+                "url": "https://api.github.com/repos/guzzle/guzzle/zipball/d55f64afcb060d98a911f6c078e87059092f2aea",
+                "reference": "d55f64afcb060d98a911f6c078e87059092f2aea",
                 "shasum": ""
             },
             "require": {
@@ -1902,7 +1902,7 @@
             ],
             "support": {
                 "issues": "https://github.com/guzzle/guzzle/issues",
-                "source": "https://github.com/guzzle/guzzle/tree/8.6.0"
+                "source": "https://github.com/guzzle/guzzle/tree/8.6.2"
             },
             "funding": [
                 {
@@ -1918,8 +1918,8 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-11-22T16:48:13+00:00",
-            "published-time": "2026-11-22T16:50:37+00:00"
+            "time": "2026-12-01T23:28:28+00:00",
+            "published-time": "2026-12-01T23:29:44+00:00"
         },
         {
             "name": "guzzlehttp/promises",
@@ -2426,16 +2426,16 @@
         },
         {
             "name": "laravel/framework",
-            "version": "v13.44.1",
+            "version": "v13.45.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/laravel/framework.git",
-                "reference": "8a8c4a84852869e13190d89f9da873cd9a70f14c"
+                "reference": "d511e1f6376ba37d2de4bd30cefc4acbd1b800ea"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/laravel/framework/zipball/8a8c4a84852869e13190d89f9da873cd9a70f14c",
-                "reference": "8a8c4a84852869e13190d89f9da873cd9a70f14c",
+                "url": "https://api.github.com/repos/laravel/framework/zipball/d511e1f6376ba37d2de4bd30cefc4acbd1b800ea",
+                "reference": "d511e1f6376ba37d2de4bd30cefc4acbd1b800ea",
                 "shasum": ""
             },
             "require": {
@@ -2655,8 +2655,8 @@
                 "issues": "https://github.com/laravel/framework/issues",
                 "source": "https://github.com/laravel/framework"
             },
-            "time": "2026-11-24T16:10:06+00:00",
-            "published-time": "2026-11-24T16:10:17+00:00"
+            "time": "2026-12-01T17:10:21+00:00",
+            "published-time": "2026-12-01T17:10:33+00:00"
         },
         {
             "name": "laravel/mcp",
@@ -2993,16 +2993,16 @@
         },
         {
             "name": "league/commonmark",
-            "version": "2.10.10",
+            "version": "2.10.11",
             "source": {
                 "type": "git",
                 "url": "https://github.com/thephpleague/commonmark.git",
-                "reference": "3e956235b26ea34ea721a302e27eae9a32cb9ef0"
+                "reference": "6b3e51fc89ef73ae5f0178ebe4e426492c230c07"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/thephpleague/commonmark/zipball/3e956235b26ea34ea721a302e27eae9a32cb9ef0",
-                "reference": "3e956235b26ea34ea721a302e27eae9a32cb9ef0",
+                "url": "https://api.github.com/repos/thephpleague/commonmark/zipball/6b3e51fc89ef73ae5f0178ebe4e426492c230c07",
+                "reference": "6b3e51fc89ef73ae5f0178ebe4e426492c230c07",
                 "shasum": ""
             },
             "require": {
@@ -3096,8 +3096,8 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-11-26T14:08:53+00:00",
-            "published-time": "2026-11-26T14:12:37+00:00"
+            "time": "2026-12-01T12:13:14+00:00",
+            "published-time": "2026-12-01T12:13:25+00:00"
         },
         {
             "name": "league/config",
@@ -3742,16 +3742,16 @@
         },
         {
             "name": "livewire/livewire",
-            "version": "v4.4.10",
+            "version": "v4.4.11",
             "source": {
                 "type": "git",
                 "url": "https://github.com/livewire/livewire.git",
-                "reference": "33bd7d18b52d787b107bb7da9911be3c392b88c3"
+                "reference": "53f6c77b796cd7eb310300875afa877cfdf86bf5"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/livewire/livewire/zipball/33bd7d18b52d787b107bb7da9911be3c392b88c3",
-                "reference": "33bd7d18b52d787b107bb7da9911be3c392b88c3",
+                "url": "https://api.github.com/repos/livewire/livewire/zipball/53f6c77b796cd7eb310300875afa877cfdf86bf5",
+                "reference": "53f6c77b796cd7eb310300875afa877cfdf86bf5",
                 "shasum": ""
             },
             "require": {
@@ -3806,7 +3806,7 @@
             "description": "A front-end framework for Laravel.",
             "support": {
                 "issues": "https://github.com/livewire/livewire/issues",
-                "source": "https://github.com/livewire/livewire/tree/v4.4.10"
+                "source": "https://github.com/livewire/livewire/tree/v4.4.11"
             },
             "funding": [
                 {
@@ -3814,8 +3814,8 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-11-24T13:59:35+00:00",
-            "published-time": "2026-11-24T14:27:22+00:00"
+            "time": "2026-12-01T16:01:54+00:00",
+            "published-time": "2026-12-02T16:37:23+00:00"
         },
         {
             "name": "mallardduck/blade-lucide-icons",
@@ -3986,16 +3986,16 @@
         },
         {
             "name": "nesbot/carbon",
-            "version": "3.15.1",
+            "version": "3.15.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/CarbonPHP/carbon.git",
-                "reference": "ce0e5636fae7d1e99856eb70cae4c719a284aa08"
+                "reference": "43b160763c066ffa86450b215fde6253e5c866b1"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/CarbonPHP/carbon/zipball/ce0e5636fae7d1e99856eb70cae4c719a284aa08",
-                "reference": "ce0e5636fae7d1e99856eb70cae4c719a284aa08",
+                "url": "https://api.github.com/repos/CarbonPHP/carbon/zipball/43b160763c066ffa86450b215fde6253e5c866b1",
+                "reference": "43b160763c066ffa86450b215fde6253e5c866b1",
                 "shasum": ""
             },
             "require": {
@@ -4014,13 +4014,13 @@
             "require-dev": {
                 "doctrine/dbal": "^3.6.3 || ^4.0",
                 "doctrine/orm": "^2.15.2 || ^3.0",
-                "friendsofphp/php-cs-fixer": "^v3.87.1",
-                "kylekatarnls/multi-tester": "^2.5.3",
-                "phpmd/phpmd": "^3.0@dev",
+                "friendsofphp/php-cs-fixer": "^3.95.32",
+                "kylekatarnls/multi-tester": "^2.6.1",
+                "phpmd/phpmd": "^3.0.0",
                 "phpstan/extension-installer": "^1.4.3",
-                "phpstan/phpstan": "^2.1.22",
-                "phpunit/phpunit": "^10.5.53",
-                "squizlabs/php_codesniffer": "^3.13.4 || ^4.0.0"
+                "phpstan/phpstan": "^2.3.7",
+                "phpunit/phpunit": "^10.5.67",
+                "squizlabs/php_codesniffer": "^4.0.4"
             },
             "bin": [
                 "bin/carbon"
@@ -4088,8 +4088,8 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-10-25T14:32:48+00:00",
-            "published-time": "2026-10-25T14:41:05+00:00"
+            "time": "2026-12-02T10:25:43+00:00",
+            "published-time": "2026-12-02T10:36:48+00:00"
         },
         {
             "name": "nette/php-generator",
@@ -9037,16 +9037,16 @@
         },
         {
             "name": "webgoeroe/core",
-            "version": "v0.64.0",
+            "version": "v0.68.2",
             "source": {
                 "type": "git",
                 "url": "git@github.com:ElPablo010/core.git",
-                "reference": "ff087ed1a2d2b4ff22f7b33415c9b47b6ec3525d"
+                "reference": "1adfd76fda3e0c90d62c05ba325c641d83c378dc"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/ElPablo010/core/zipball/ff087ed1a2d2b4ff22f7b33415c9b47b6ec3525d",
-                "reference": "ff087ed1a2d2b4ff22f7b33415c9b47b6ec3525d",
+                "url": "https://api.github.com/repos/ElPablo010/core/zipball/1adfd76fda3e0c90d62c05ba325c641d83c378dc",
+                "reference": "1adfd76fda3e0c90d62c05ba325c641d83c378dc",
                 "shasum": ""
             },
             "require": {
@@ -9058,6 +9058,12 @@
                 "livewire/livewire": "^4.0",
                 "mallardduck/blade-lucide-icons": "^1.26|^2.0",
                 "php": "^8.3"
+            },
+            "replace": {
+                "webgoeroe/ai-builder": "*",
+                "webgoeroe/chat": "*",
+                "webgoeroe/reviews": "*",
+                "webgoeroe/seo-growth": "*"
             },
             "type": "library",
             "extra": {
@@ -9077,96 +9083,10 @@
             ],
             "description": "Site-basis van De WebGoeroe: page-builder met blokken, media, menu's, redirects, header/footer, SEO (sitemap, robots, llms.txt, JSON-LD) en formulieren voor Laravel + Filament-sites.",
             "support": {
-                "source": "https://github.com/ElPablo010/core/tree/v0.64.0",
+                "source": "https://github.com/ElPablo010/core/tree/v0.68.2",
                 "issues": "https://github.com/ElPablo010/core/issues"
             },
-            "time": "2026-11-30T15:49:28+00:00"
-        },
-        {
-            "name": "webgoeroe/reviews",
-            "version": "v0.4.0",
-            "source": {
-                "type": "git",
-                "url": "git@github.com:ElPablo010/reviews.git",
-                "reference": "9d6df2f09835cc5233534862b38cbbadb98ff49d"
-            },
-            "dist": {
-                "type": "zip",
-                "url": "https://api.github.com/repos/ElPablo010/reviews/zipball/9d6df2f09835cc5233534862b38cbbadb98ff49d",
-                "reference": "9d6df2f09835cc5233534862b38cbbadb98ff49d",
-                "shasum": ""
-            },
-            "require": {
-                "filament/filament": "^5.0",
-                "laravel/framework": "^13.0",
-                "php": "^8.3",
-                "webgoeroe/core": ">=0.64.0 <1.0"
-            },
-            "type": "library",
-            "extra": {
-                "laravel": {
-                    "providers": [
-                        "Webgoeroe\\Reviews\\ReviewsServiceProvider"
-                    ]
-                }
-            },
-            "autoload": {
-                "psr-4": {
-                    "Webgoeroe\\Reviews\\": "src/"
-                }
-            },
-            "license": [
-                "proprietary"
-            ],
-            "description": "Reviews-module van De WebGoeroe: Google-reviews vragen aan contacten met persoonlijke link, klikregistratie, herinneringen en afmelden, voor Laravel + Filament-sites op webgoeroe/core.",
-            "support": {
-                "source": "https://github.com/ElPablo010/reviews/tree/v0.4.0",
-                "issues": "https://github.com/ElPablo010/reviews/issues"
-            },
-            "time": "2026-11-30T15:49:31+00:00"
-        },
-        {
-            "name": "webgoeroe/seo-growth",
-            "version": "v0.16.0",
-            "source": {
-                "type": "git",
-                "url": "git@github.com:ElPablo010/seo-growth.git",
-                "reference": "4d5899644fea4fe768f9391c6c5f64b16f8109a6"
-            },
-            "dist": {
-                "type": "zip",
-                "url": "https://api.github.com/repos/ElPablo010/seo-growth/zipball/4d5899644fea4fe768f9391c6c5f64b16f8109a6",
-                "reference": "4d5899644fea4fe768f9391c6c5f64b16f8109a6",
-                "shasum": ""
-            },
-            "require": {
-                "filament/filament": "^5.0",
-                "laravel/framework": "^13.0",
-                "php": "^8.3",
-                "webgoeroe/core": ">=0.64.0 <1.0"
-            },
-            "type": "library",
-            "extra": {
-                "laravel": {
-                    "providers": [
-                        "Webgoeroe\\SeoGrowth\\SeoGrowthServiceProvider"
-                    ]
-                }
-            },
-            "autoload": {
-                "psr-4": {
-                    "Webgoeroe\\SeoGrowth\\": "src/"
-                }
-            },
-            "license": [
-                "proprietary"
-            ],
-            "description": "Groei-module van De WebGoeroe: Search Console, Google Analytics 4, leads-attributie, DataForSEO, AI-briefing en goedkeuringsdashboard voor Laravel + Filament-sites.",
-            "support": {
-                "source": "https://github.com/ElPablo010/seo-growth/tree/v0.16.0",
-                "issues": "https://github.com/ElPablo010/seo-growth/issues"
-            },
-            "time": "2026-11-30T15:49:38+00:00"
+            "time": "2026-12-04T14:36:02+00:00"
         }
     ],
     "packages-dev": [
