@@ -2583,16 +2583,16 @@
         },
         {
             "name": "laravel/framework",
-            "version": "v13.46.0",
+            "version": "v13.47.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/laravel/framework.git",
-                "reference": "7129f8a374a0fa604800440050edb827a3d9113e"
+                "reference": "bc2c3c7b9b24767c9b70616a4071e4f007288797"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/laravel/framework/zipball/7129f8a374a0fa604800440050edb827a3d9113e",
-                "reference": "7129f8a374a0fa604800440050edb827a3d9113e",
+                "url": "https://api.github.com/repos/laravel/framework/zipball/bc2c3c7b9b24767c9b70616a4071e4f007288797",
+                "reference": "bc2c3c7b9b24767c9b70616a4071e4f007288797",
                 "shasum": ""
             },
             "require": {
@@ -2629,7 +2629,7 @@
                 "psr/simple-cache": "^1.0 || ^2.0 || ^3.0",
                 "ramsey/uuid": "^4.7",
                 "symfony/console": "^7.4.0 || ^8.0.0",
-                "symfony/error-handler": "^7.4.0 || ^8.0.0",
+                "symfony/error-handler": "^7.4.14 || ^8.0.14",
                 "symfony/finder": "^7.4.0 || ^8.0.0",
                 "symfony/http-foundation": "^7.4.0 || ^8.0.0",
                 "symfony/http-kernel": "^7.4.0 || ^8.0.0",
@@ -2812,8 +2812,8 @@
                 "issues": "https://github.com/laravel/framework/issues",
                 "source": "https://github.com/laravel/framework"
             },
-            "time": "2026-12-08T15:33:02+00:00",
-            "published-time": "2026-12-08T15:33:14+00:00"
+            "time": "2026-12-15T13:58:42+00:00",
+            "published-time": "2026-12-15T13:58:51+00:00"
         },
         {
             "name": "laravel/mcp",
@@ -9912,16 +9912,16 @@
         },
         {
             "name": "webgoeroe/core",
-            "version": "v0.81.5",
+            "version": "v0.81.7",
             "source": {
                 "type": "git",
                 "url": "git@github.com:ElPablo010/core.git",
-                "reference": "447e045e9e0a437ca492786436358e8d8a71dc06"
+                "reference": "28c15e124e6b2d89e4eb38d1bff505653831ae5c"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/ElPablo010/core/zipball/447e045e9e0a437ca492786436358e8d8a71dc06",
-                "reference": "447e045e9e0a437ca492786436358e8d8a71dc06",
+                "url": "https://api.github.com/repos/ElPablo010/core/zipball/28c15e124e6b2d89e4eb38d1bff505653831ae5c",
+                "reference": "28c15e124e6b2d89e4eb38d1bff505653831ae5c",
                 "shasum": ""
             },
             "require": {
@@ -9961,10 +9961,10 @@
             ],
             "description": "Site-basis van De WebGoeroe: page-builder met blokken, media, menu's, redirects, header/footer, SEO (sitemap, robots, llms.txt, JSON-LD) en formulieren voor Laravel + Filament-sites.",
             "support": {
-                "source": "https://github.com/ElPablo010/core/tree/v0.81.5",
+                "source": "https://github.com/ElPablo010/core/tree/v0.81.7",
                 "issues": "https://github.com/ElPablo010/core/issues"
             },
-            "time": "2026-12-15T10:09:11+00:00"
+            "time": "2026-12-15T12:55:54+00:00"
         }
     ],
     "packages-dev": [
