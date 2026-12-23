@@ -8,6 +8,7 @@ use Livewire\Features\SupportTesting\Testable;
 use Livewire\Livewire;
 use Webgoeroe\Core\Mail\FormSubmissionMail;
 use Webgoeroe\Core\Models\FormSubmission;
+use Webgoeroe\Core\Support\SubmissionMerger;
 
 // De melding gaat naar config('mail.notify_to') (live: het afzenderadres info@).
 beforeEach(fn () => config(['mail.notify_to' => 'info@raaminzicht.be']));
@@ -216,7 +217,8 @@ it('limits submissions to 5 per hour per IP', function () {
 
     spamCandidate()->call('submit')->assertHasErrors('email');
 
-    expect(FormSubmission::count())->toBe(5);
+    // Alle vijf bewaard; de core telt ze als één lead (samengevoegd per persoon).
+    expect(FormSubmission::withoutGlobalScope(SubmissionMerger::SCOPE)->count())->toBe(5);
 });
 
 it('silently drops the bot pattern seen in October 2026', function (array $fields) {

@@ -19,8 +19,24 @@
 
     $field = 'mt-1.5 block w-full rounded-xl border border-primary-200 bg-white px-4 py-3 text-sm text-primary-950 placeholder:text-primary-400 transition-colors focus:border-accent-400 focus:outline-none focus:ring-4 focus:ring-accent-400/15';
     $labelCls = 'text-sm font-medium text-primary-900';
+
+    // form_type → Livewire-component + parameters uit het register
+    // (Core::formTypes(), AppServiceProvider): offerte/contact/beide
+    // renderen allemaal LeadForm.
+    $formTypes = \Webgoeroe\Core\Core::formTypes();
+    $formComponent = $formTypes->component($type) ?? 'lead-form';
+    $formParams = $formTypes->has($type)
+        ? $formTypes->params($type, $content, $section)
+        : \App\Providers\AppServiceProvider::leadFormParams($content, $section);
+
+    // Weergave "Popup" (enkel formulieren uit de formulierbouwer): geen sectie,
+    // alleen de verborgen popup die een knop of link naar #form-<id> opent.
+    $isPopup = ($content['form_display'] ?? 'inline') === 'popup' && \Webgoeroe\Core\Support\CustomForm::isType($type);
 @endphp
 
+@if ($isPopup)
+    @livewire($formComponent, [...$formParams, 'layout' => 'popup'], key('lead-form-'.($section?->id ?? $content['section_id'] ?? 'x')))
+@else
 <x-site.sections.wrapper :content="$content" class="{{ $bg }}">
     <div class="mx-auto max-w-7xl px-6 py-20 lg:py-28">
         <div class="grid items-start gap-12 {{ $showSidebar ? 'lg:grid-cols-5' : 'mx-auto max-w-2xl' }}">
@@ -33,17 +49,6 @@
                     align="left"
                     :dark="$dark"
                 />
-
-                @php
-                    // form_type → Livewire-component + parameters uit het register
-                    // (Core::formTypes(), AppServiceProvider): offerte/contact/beide
-                    // renderen allemaal LeadForm.
-                    $formTypes = \Webgoeroe\Core\Core::formTypes();
-                    $formComponent = $formTypes->component($type) ?? 'lead-form';
-                    $formParams = $formTypes->has($type)
-                        ? $formTypes->params($type, $content, $section)
-                        : \App\Providers\AppServiceProvider::leadFormParams($content, $section);
-                @endphp
 
                 <div class="mt-8">
                     @livewire($formComponent, $formParams, key('lead-form-'.($section?->id ?? $content['section_id'] ?? 'x')))
@@ -83,3 +88,4 @@
         </div>
     </div>
 </x-site.sections.wrapper>
+@endif

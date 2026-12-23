@@ -3,9 +3,10 @@
 namespace App\Support;
 
 use App\Models\Page;
+use Webgoeroe\Core\Support\Url;
 
 /**
- * Leidt de `href` van pagina-links af uit hun `page_id` op render-tijd.
+ * Leidt de `href` van pagina- en popup-links af op render-tijd.
  *
  * Links die via PageLinkField een pagina kiezen, slaan `link_type=page` +
  * `page_id` op. De `href` is een gedenormaliseerd gemak dat bij het opslaan kan
@@ -28,6 +29,12 @@ class SectionLinks
     {
         if (($node['link_type'] ?? null) === 'page' && empty($node['href']) && ! empty($node['page_id'])) {
             $node['href'] = self::hrefForPage((int) $node['page_id']);
+        }
+
+        // "Formulier (popup)": het anker dat de popup van de core opent. Gaat
+        // voor op een href die nog van een eerder linktype is blijven staan.
+        if (($node['link_type'] ?? null) === 'form' && ! empty($node['form_id'])) {
+            $node['href'] = Url::resolveCtaHref($node);
         }
 
         foreach ($node as $key => $value) {

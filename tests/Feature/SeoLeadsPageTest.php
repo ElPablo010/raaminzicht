@@ -21,7 +21,8 @@ function leadRow(string $type, string $channel, string $path, ?string $referrer 
 {
     $aanvraag = FormSubmission::create([
         'type' => $type,
-        'data' => ['name' => 'Test', 'email' => 'test@example.com'],
+        // Elk een ander adres: de core voegt aanvragen van dezelfde persoon samen tot één lead.
+        'data' => ['name' => 'Test', 'email' => uniqid().'@example.com'],
     ]);
 
     // FormSubmission::booted registreert de lead; de herkomst zetten we hier zelf.

@@ -40,7 +40,7 @@ it('toont de eigen types en in het menu het aantal te beantwoorden aanvragen', f
     $this->actingAs(User::factory()->create(['role' => UserRole::Admin]));
 
     $nieuw = aanvraag();
-    $beantwoord = aanvraag(['name' => 'Els Janssens', 'appointment' => 'maandag 9 november 2026 om 10:00'], 'afspraak');
+    $beantwoord = aanvraag(['name' => 'Els Janssens', 'email' => 'els@example.com', 'phone' => '0471 11 11 11', 'appointment' => 'maandag 9 november 2026 om 10:00'], 'afspraak');
     $beantwoord->update(['read_at' => now(), 'status' => 'contacted']);
 
     Livewire::test(ListFormSubmissions::class)
