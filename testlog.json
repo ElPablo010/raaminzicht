@@ -1,0 +1,23 @@
+{
+    "id": "6b533bd6-49de-430d-a919-f7aa784b8233",
+    "at": "2026-12-28T11:00:39+00:00",
+    "core": "0.119.2",
+    "live": [
+        "Je Facebook-pagina, Instagram en advertenties koppel je voortaan met één klik op \"Verbind met Facebook\".  Alle mails van je website hebben nu dezelfde verzorgde opmaak, met je logo en je kleur.  Koppelingen heet nu Integraties, en de blokken staan er netjes ingeklapt. Je zoekwoorden worden gevolgd in de top 30 van Google; staat er \"niet in top 30\", dan sta je op pagina 4 of verder.  De chatbot op Messenger of Instagram zet je nu aan of uit met één klik.  Het koppelen van je Facebook-pagina en Instagram-account geeft geen fout meer.  De knop \"Verbind met Facebook\" opent nu Facebook.  De chat heet in je admin nu overal \"Chatbot\".  De chatbot op WhatsApp, Messenger en Instagram kent geen testnummers meer: aan is aan voor iedereen.  De instellingen van de chat zijn weer te openen via Instellingen → Modules.  De melding van een nieuwe aanvraag staat nu in de stijl van je website. Het aantal dagen dat je vooruit openzet telt nu enkel dagen waarop echt nog iets vrij is. Rond feestdagen of bij volle dagen blijft er dus iets te kiezen.  Geen zichtbare verandering.  Berichten van Facebook en Instagram kunnen nu in dezelfde lijst met gesprekken komen, en de chatbot kan er antwoorden. Dit staat uit tot het gekoppeld en aangezet is; Meta moet de app daarvoor eerst goedkeuren.  Wie je via WhatsApp schrijft, krijgt geen mail meer als je antwoord even op zich laat wachten. Jij krijgt wel een herinnering.  Je krijgt in de admin nog maar één melding per nieuw chatbericht.  Automatische meldingen zoals \"Nieuwe Google-review\" staan nu in de stijl van je website.  De chatbot op WhatsApp houdt nu rekening met wanneer iemand een afspraak wil. De teller bij \"Gesprekken\" klopt zonder de pagina te herladen.  Bij elke offerte zie je of de factuur een concept, verstuurd, betaald, te laat of gecrediteerd is. Je klant krijgt de boekingslink pas wanneer de factuur echt verstuurd is.  Pas je de lijnen van een goedgekeurde offerte aan door ze opnieuw toe te voegen uit je dienstenlijst, dan blijft de boekingslink van je klant werken.  Wie een chatwidget met AI en een gekoppeld WhatsApp-nummer heeft, kan de chatbot nu ook op WhatsApp laten antwoorden. Dit staat uit tot je het zelf aanzet.  Wie eerst een formulier op je pagina invult, hoeft in de agenda eronder naam en e-mail niet opnieuw te typen.  Elke soort afspraak heeft nu een eigen link die je kan doorsturen. Klanten met een offerte boeken hun sessies zelf zonder online te betalen (dat gaat via de factuur), en wie online betaalt krijgt automatisch een factuur."
+    ],
+    "tests": [
+        {
+            "label": "Automatische tests",
+            "ok": true,
+            "detail": "2466 groen, 0 rood, 0 errors, 33 skip"
+        },
+        {
+            "label": "Belangrijkste pagina's laden (lokaal)",
+            "ok": true,
+            "detail": "7 pagina's"
+        }
+    ],
+    "not_tested": [
+        "Live niet geprobeerd: formulieren versturen, e-mails, WhatsApp en sms, betalingen en koppelingen met andere diensten. De automatische tests draaiden lokaal op een kopie van de site."
+    ]
+}
